@@ -4,6 +4,8 @@ Find BP_LSMActor and drag it to the level:
 
 ![image](https://github.com/user-attachments/assets/2c6737e1-02f7-4e81-8a92-7588ebbdd197)
 
+_**BP_LSMActor should be placed at the Persistent level, in sub-levels and LevelInstances have not been tested yet!**_
+
 ***
 
 On the right side of the Details panel, you will see the settings for this Actor:
